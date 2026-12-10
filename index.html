@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ahui 的个人视觉作品集——跨境电商、品牌营销与三维视觉设计。">
+  <title>AHUI® — 跨境电商视觉设计师</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="service-offer.css">
+  <link rel="stylesheet" href="personal-practice.css">
+  <link rel="stylesheet" href="social-showcase.css">
+  <link rel="stylesheet" href="refinements.css">
+  <style>.personal-practice{scroll-margin-top:86px}</style>
+  <style>.ticker-track{white-space:nowrap}.ticker-track span,.ticker-track i{flex:0 0 auto}.hero h1 em{display:block;font-size:.56em;line-height:1.08;letter-spacing:-2px;margin-top:12px}</style>
+  <style>
+    .ticker-track{display:flex;gap:0;width:max-content}
+    .ticker-group{display:flex;align-items:center;justify-content:space-around;gap:36px;min-width:100vw;padding:0 18px;flex:0 0 auto}
+    .about-section{padding-top:140px}
+    .about-title h2 em{display:inline-block;color:#345a2f}
+    .about-grid{grid-template-columns:.82fr 1.18fr;gap:72px;align-items:stretch}
+    .portrait-card{display:flex;flex-direction:column;height:100%}
+    .portrait-art{flex:1;height:auto;min-height:600px}
+    .about-copy{display:flex;flex-direction:column;justify-content:center;font-size:16px;line-height:1.7}
+    .about-highlights{display:block;margin-bottom:34px;border-bottom:1px solid #bfc4b6}
+    .highlight{min-height:108px;padding:0 0 18px;display:flex;flex-direction:column;justify-content:flex-end}
+    .highlight b{font-size:54px;line-height:1;color:#477339;letter-spacing:-2px}
+    .highlight span{font-size:11px;color:#70776c}
+    .profile-intro{margin:0 0 28px;font-size:17px;line-height:1.75;letter-spacing:0}
+    .about-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+    .info-item{padding:15px 0;border-top:1px solid #d2d5cb}
+    .info-item span,.about-skills>span{display:block;margin-bottom:7px;color:#61853a;font-size:10px;font-weight:700;letter-spacing:.08em}
+    .info-item strong{font-size:14px;line-height:1.55}
+    .about-skills{padding-top:18px;border-top:1px solid #d2d5cb}
+    .skill-tags{display:flex;flex-wrap:wrap;gap:8px}
+    .skill-tags span{padding:7px 12px;border:1px solid #c4c9bc;border-radius:999px;color:#41463e;font:11px monospace;background:rgba(255,255,255,.35)}
+    .career-list{display:grid;gap:76px}
+    .career-entry{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:stretch}
+    .career-entry.reverse{grid-template-columns:.92fr 1.08fr}
+    .career-visual,.career-copy{min-height:600px;border-radius:22px;overflow:hidden}
+    .career-visual{position:relative;display:grid;place-items:center;background:#dfe5d4}
+    .career-image{width:100%;height:100%;min-height:600px;object-fit:cover;object-position:center;display:block}
+    .career-copy{padding:34px;background:radial-gradient(circle at 85% 90%,rgba(175,255,84,.45),transparent 32%),#e9ecd9;display:flex;flex-direction:column}
+    .career-label{font-size:10px;letter-spacing:.12em;color:#5f7c51;text-transform:uppercase}
+    .career-copy h3{margin:24px 0 5px;font-size:27px;line-height:1.15;letter-spacing:-1px}
+    .career-role{margin:0;font-size:18px;font-weight:700}.career-date{margin:5px 0 22px;font-size:11px;color:#687163}
+    .career-summary{margin:0 0 22px;font-size:13px;line-height:1.65;color:#33372f}
+    .career-duties{padding-top:18px;border-top:1px solid #c8cebe}.career-duties h4{margin:0 0 12px;font-size:12px}
+    .career-duties ul{margin:0;padding-left:17px;display:grid;gap:8px}.career-duties li{font-size:11px;line-height:1.55;color:#4b5148}
+    .career-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:20px}.career-tags span{padding:6px 10px;border:1px solid #b8c0ae;border-radius:999px;font-size:9px;color:#54604f}
+    .campaign-window{width:82%;height:72%;padding:24px;border-radius:14px;background:#161719;color:#fff;box-shadow:0 28px 70px rgba(0,0,0,.25);transform:rotate(-3deg);position:relative;overflow:hidden}
+    .campaign-window:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;right:-80px;bottom:-100px;background:radial-gradient(circle at 35% 30%,#fff 0,#ff5b55 24%,#9b1c3d 58%,#291429 72%)}
+    .campaign-window small,.campaign-window strong,.campaign-window span{position:relative;z-index:1}.campaign-window small{font-size:8px;letter-spacing:.14em;color:#bdc0bd}.campaign-window strong{display:block;margin-top:75px;font-size:42px;line-height:.95;letter-spacing:-2px}.campaign-window span{position:absolute;bottom:24px;left:24px;font-size:10px;color:#d6ff35}
+    .placeholder-shot{background:linear-gradient(135deg,#d9e5ca,#a7c987);color:#fff}.placeholder-shot.alt{background:linear-gradient(135deg,#bec9eb,#6e78a7)}.placeholder-shot.warm{background:linear-gradient(135deg,#f0cdb4,#d97a55)}
+    .placeholder-shot div{width:76%;height:72%;border:1px solid rgba(255,255,255,.55);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(255,255,255,.1);backdrop-filter:blur(10px)}
+    .placeholder-shot b{font-size:64px;font-weight:500;letter-spacing:-3px}.placeholder-shot span{font-size:10px;letter-spacing:.18em}
+    .hero{min-height:960px;padding-bottom:350px}
+    .hero-showcase{position:absolute;z-index:3;left:0;right:0;bottom:74px;overflow:hidden;padding:22px 0;transform:rotate(-1deg)}
+    .hero-showcase:before,.hero-showcase:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:10vw;pointer-events:none}
+    .hero-showcase:before{left:0;background:linear-gradient(90deg,#050605,transparent)}
+    .hero-showcase:after{right:0;background:linear-gradient(-90deg,#050605,transparent)}
+    .showcase-track{display:flex;width:max-content;animation:showcase-scroll 30s linear infinite;will-change:transform}
+    .hero-showcase:hover .showcase-track{animation-duration:48s}
+    .showcase-group{display:flex;align-items:center;gap:14px;padding-right:14px}
+    .showcase-card{--tilt-x:0deg;--tilt-y:0deg;--base-rotate:0deg;position:relative;width:560px;aspect-ratio:16/9;flex:none;overflow:hidden;border-radius:2px;border:1px solid rgba(255,255,255,.14);box-shadow:0 28px 65px rgba(0,0,0,.48);transition:transform .22s ease-out,filter .3s ease,box-shadow .3s ease;transform:perspective(1000px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) rotateZ(var(--base-rotate));transform-origin:center;will-change:transform}
+    .showcase-card:nth-child(2n){--base-rotate:.65deg}.showcase-card:nth-child(3n){--base-rotate:-.55deg}
+    .showcase-card:hover{z-index:4;filter:brightness(1.06);box-shadow:0 38px 80px rgba(0,0,0,.58);transform:perspective(1000px) translateY(-8px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) rotateZ(var(--base-rotate)) scale(1.018)}
+    .showcase-card:after{display:none}
+    .showcase-card img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+    .showcase-card:focus-visible{outline:3px solid #dfff00;outline-offset:4px}
+    .showcase-card:nth-child(1){background:linear-gradient(135deg,#dfff00,#167442 58%,#07130b)}
+    .showcase-card:nth-child(2){background:radial-gradient(circle at 68% 35%,#ffdfc7 0 11%,transparent 12%),linear-gradient(135deg,#ff684f,#7a183d)}
+    .showcase-card:nth-child(3){background:linear-gradient(125deg,#aac5ff,#5557ab 52%,#171835)}
+    .showcase-card:nth-child(4){background:radial-gradient(circle at center,#cbffdb,#26a963 48%,#052b1b)}
+    .showcase-card:nth-child(5){background:linear-gradient(135deg,#f1c6a8,#be6948 50%,#3b1e18)}
+    @keyframes showcase-scroll{to{transform:translateX(-50%)}}
+    .career-copy.placeholder{justify-content:space-between}.career-copy.placeholder h3{font-size:32px}.placeholder-lines{display:grid;gap:13px}.placeholder-lines i{display:block;height:1px;background:#c5cabc}.placeholder-lines i:nth-child(2){width:76%}.placeholder-lines i:nth-child(3){width:54%}
+    @media(max-width:800px){.ticker-group{gap:24px;padding:0 12px}.about-grid{grid-template-columns:1fr;gap:36px}.portrait-art{min-height:480px}.about-info-grid{grid-template-columns:1fr}.about-title h2 em{font-size:.85em}.career-entry,.career-entry.reverse{grid-template-columns:1fr}.career-entry.reverse .career-copy{order:2}.career-visual,.career-copy{min-height:480px}.career-image{min-height:480px}.campaign-window strong{font-size:34px}.hero{min-height:880px;padding-bottom:270px}.hero-showcase{bottom:60px}.showcase-card{width:330px}.showcase-card span{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){.showcase-track{animation:none}}
+    .hero-showcase{height:350px;bottom:42px;padding:0;transform:none;perspective:1200px;cursor:grab;touch-action:pan-y;user-select:none}.hero-showcase.is-dragging{cursor:grabbing}.showcase-track{position:absolute;left:0;top:25px;animation:none!important;transform-style:preserve-3d}.showcase-group{gap:20px;padding-right:20px}.showcase-card{width:min(43vw,620px);aspect-ratio:16/10;border:0;border-radius:16px 16px 22px 22px;transform-origin:50% 115%;box-shadow:0 35px 80px rgba(0,0,0,.5);cursor:pointer}.showcase-card:before{content:"";position:absolute;inset:-1px;z-index:2;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),inset 0 -35px 50px rgba(0,0,0,.18);pointer-events:none}.showcase-hint{position:absolute;z-index:4;right:5%;bottom:8px;color:#aeb3aa;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.project-modal{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:24px;background:rgba(3,4,3,.76);backdrop-filter:blur(18px);opacity:0;visibility:hidden;transition:.35s}.project-modal.is-open{opacity:1;visibility:visible}.project-modal-panel{position:relative;width:min(1050px,94vw);max-height:90vh;overflow:auto;border:1px solid rgba(255,255,255,.16);border-radius:28px;background:#101210;color:#fff;box-shadow:0 35px 100px rgba(0,0,0,.65);transform:translateY(35px) scale(.96);transition:transform .4s}.project-modal.is-open .project-modal-panel{transform:none}.project-modal-visual{height:min(54vh,560px);background:linear-gradient(135deg,#dfff00,#167442 58%,#07130b)}.project-modal-copy{padding:34px 38px 42px}.project-modal-copy small{color:#dfff00}.project-modal-copy h3{margin:12px 0;font-size:clamp(32px,5vw,64px)}.project-modal-copy p{max-width:650px;color:#aeb3aa;line-height:1.7}.project-modal-close{position:absolute;z-index:3;right:18px;top:18px;width:48px;height:48px;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:22px;cursor:pointer}body.modal-open{overflow:hidden}
+    .portfolio-section{background:#f5f6ef;padding:150px max(24px,calc((100vw - 1180px)/2));overflow:hidden}.portfolio-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}.portfolio-intro h2{font-size:clamp(54px,7vw,92px);line-height:.93;letter-spacing:-5px;margin:24px 0}.portfolio-intro h2 em{font-family:var(--serif);font-weight:600}.portfolio-intro>p{max-width:470px;color:#60675d;line-height:1.8}.portfolio-nav{position:sticky;z-index:12;top:96px;display:flex;gap:8px;width:max-content;max-width:100%;overflow:auto;margin:52px 0 30px;padding:7px;border:1px solid #d1d5ca;border-radius:999px;background:rgba(245,246,239,.86);backdrop-filter:blur(14px)}.portfolio-nav a{padding:10px 16px;border-radius:999px;font-size:11px;white-space:nowrap}.portfolio-nav a:hover{background:#10120d;color:#fff}.portfolio-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #c9cdc2;border-bottom:1px solid #c9cdc2}.portfolio-stats div{padding:24px;border-right:1px solid #c9cdc2}.portfolio-stats div:last-child{border:0}.portfolio-stats b{display:block;font-size:42px;color:#477339}.portfolio-stats span{font-size:10px;color:#747a70}.portfolio-block{scroll-margin-top:130px;padding:125px 0}.portfolio-block-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:48px;align-items:end}.portfolio-block-head>div{display:flex;align-items:baseline;gap:20px}.portfolio-block-head>div>span{font:italic 30px var(--serif);color:#66815b}.portfolio-block-head h3{margin:0;font-size:clamp(38px,5vw,66px);letter-spacing:-3px}.portfolio-block-head>p{max-width:520px;margin:0;color:#687064;line-height:1.7;font-size:13px}
+    .page-project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.page-project-card{position:relative;min-height:520px;padding:34px;border-radius:26px;overflow:hidden;background:#dfe7d5;cursor:pointer;transition:transform .35s,box-shadow .35s}.page-project-card:hover{transform:translateY(-8px);box-shadow:0 28px 65px rgba(40,55,35,.16)}.page-project-card.featured{grid-column:span 2;min-height:620px}.browser-device{position:absolute;left:7%;top:9%;width:72%;height:65%;overflow:hidden;border:7px solid #171917;border-radius:12px;background:#fff;box-shadow:0 25px 55px rgba(0,0,0,.25);transform:rotate(-2deg)}.browser-bar{height:25px;background:#1e211f;display:flex;align-items:center;gap:5px;padding:0 9px}.browser-bar i{width:6px;height:6px;border-radius:50%;background:#777}.page-placeholder{height:calc(100% - 25px);padding:30px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(145deg,#e76c55,#6f234c)}.page-placeholder b{font-size:clamp(28px,4vw,52px);line-height:.88;letter-spacing:-2px}.page-placeholder span{margin-top:14px;font-size:9px;letter-spacing:.2em}.phone-device{position:absolute;right:7%;top:18%;width:25%;height:58%;padding:7px;border-radius:26px;background:#101110;box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(4deg)}.phone-device>div{height:100%;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:linear-gradient(#ff9f75,#762b52)}.phone-device b{font-size:48px}.phone-device span{font-size:8px;letter-spacing:.2em}.page-project-meta{position:absolute;left:34px;right:34px;bottom:28px}.page-project-meta small{font-size:9px;letter-spacing:.15em;color:#4c6943}.page-project-meta h4{margin:7px 0 2px;font-size:24px}.page-project-meta p{margin:0;font-size:11px;color:#657061}.theme-blue{background:#d9e2f3}.theme-blue .page-placeholder,.theme-blue .phone-device>div{background:linear-gradient(145deg,#4ca6e8,#263d83)}.theme-violet{background:#e2daf0}.theme-violet .page-placeholder,.theme-violet .phone-device>div{background:linear-gradient(145deg,#9d78e5,#3b225f)}.theme-lime{background:#e9f5c4}.theme-lime .page-placeholder,.theme-lime .phone-device>div{background:linear-gradient(145deg,#dfff00,#167442)}.theme-orange{background:#f3dfc9}.theme-orange .page-placeholder,.theme-orange .phone-device>div{background:linear-gradient(145deg,#ff8e37,#9d2b21)}
+    .banner-gallery{margin-left:calc(max(24px,calc((100vw - 1180px)/2))*-1);margin-right:calc(max(24px,calc((100vw - 1180px)/2))*-1);padding:125px 0;background:#070807;color:#fff}.banner-gallery .portfolio-block-head{padding:0 max(24px,calc((100vw - 1180px)/2))}.portfolio-block-head.light h3{color:#fff}.portfolio-block-head.light>p{color:#9da39a}.banner-row{overflow:hidden;padding:10px 0}.banner-track{display:flex;width:max-content;gap:18px}.banner-item{position:relative;width:410px;aspect-ratio:16/6;flex:none;overflow:hidden;border-radius:11px;cursor:pointer;box-shadow:0 20px 50px rgba(0,0,0,.36);transition:transform .3s,filter .3s}.banner-item:hover{transform:scale(1.025);filter:brightness(1.1)}.banner-item div{position:absolute;inset:0;display:flex;align-items:flex-end;padding:18px;background:linear-gradient(135deg,#ffb648,#f16438 55%,#7b1735);color:#fff}.banner-item:nth-child(3n+2) div{background:linear-gradient(135deg,#60c8ff,#2372b6 58%,#132f62)}.banner-item:nth-child(3n) div{background:linear-gradient(135deg,#dfff00,#3e8b3e 58%,#0d3a26)}.banner-item b{font-size:18px}.banner-item small{position:absolute;right:15px;top:14px;font-size:8px;letter-spacing:.12em}.banner-left{animation:banner-left 42s linear infinite}.banner-right{animation:banner-right 48s linear infinite;transform:translateX(-50%)}.banner-row:hover .banner-track{animation-play-state:paused}.banner-legend{display:flex;gap:28px;padding:30px max(24px,calc((100vw - 1180px)/2)) 0;color:#92988f;font-size:10px}.banner-legend i{display:inline-block;width:6px;height:6px;margin-right:8px;border-radius:50%;background:#dfff00}@keyframes banner-left{to{transform:translateX(-50%)}}@keyframes banner-right{to{transform:translateX(0)}}
+    .social-stack{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:start}.social-card{cursor:pointer;transition:transform .35s}.social-card:nth-child(2),.social-card:nth-child(4){margin-top:55px}.social-card:hover{transform:translateY(-12px) rotate(-1deg)}.social-poster{aspect-ratio:3/4;padding:22px;border-radius:20px;display:flex;flex-direction:column;justify-content:space-between;color:#23483e;background:linear-gradient(155deg,#fafff6 0 55%,#cfffad);border:1px solid #d8e6d0;box-shadow:0 18px 38px rgba(55,75,47,.12)}.social-poster:before{content:"XPPen · REDNOTE";font-size:8px;letter-spacing:.12em;color:#5c776e}.social-poster b{font-size:clamp(20px,2vw,30px);line-height:1.15}.social-poster span{font-size:9px;letter-spacing:.15em}.social-card h4{margin:15px 0 3px;font-size:15px}.social-card p{margin:0;color:#7a8177;font-size:10px}.archive-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.archive-entry{display:block;min-width:0;color:#171917;transition:transform .3s ease}.archive-entry:hover{transform:translateY(-6px)}.archive-cover{aspect-ratio:16/10;overflow:hidden;border:1px solid #d5d9cf;border-radius:8px;background:#e9ebe5}.archive-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .45s ease}.archive-entry:hover .archive-cover img{transform:scale(1.012)}.archive-meta{padding:20px 2px 0}.archive-meta small{display:block;color:#66815b;font-size:9px;font-weight:700;letter-spacing:.15em}.archive-meta h4{margin:9px 0 6px;font-size:clamp(23px,2.5vw,32px);letter-spacing:-.8px}.archive-meta p{max-width:480px;margin:0;color:#687064;font-size:12px;line-height:1.65}.archive-meta span{display:inline-block;margin-top:14px;border-bottom:1px solid #aeb5a8;padding-bottom:3px;font-size:11px}.archive-entry:hover .archive-meta span{border-color:#171917}
+    @media(max-width:800px){.portfolio-section{padding:100px 20px}.portfolio-intro,.portfolio-block-head{grid-template-columns:1fr}.portfolio-intro h2{letter-spacing:-3px}.portfolio-nav{top:72px;margin-top:35px}.portfolio-stats{grid-template-columns:1fr 1fr}.portfolio-stats div:nth-child(2){border-right:0}.portfolio-stats div:nth-child(-n+2){border-bottom:1px solid #c9cdc2}.portfolio-block{padding:85px 0}.page-project-grid{grid-template-columns:1fr}.page-project-card,.page-project-card.featured{grid-column:auto;min-height:450px;padding:24px}.browser-device{width:78%;height:58%;left:4%}.phone-device{width:28%;right:4%;height:52%}.page-project-meta{left:24px;bottom:22px}.banner-gallery{margin-left:-20px;margin-right:-20px}.banner-item{width:300px}.social-stack{display:flex;overflow-x:auto;padding-bottom:18px}.social-card,.social-card:nth-child(2),.social-card:nth-child(4){min-width:230px;margin-top:0}.archive-grid{grid-template-columns:1fr;gap:40px}.archive-cover{border-radius:6px}.archive-meta{padding-top:16px}.nav-links{gap:16px}.nav-links a:nth-child(4){display:none}}
+    .page-player{--project-bg:#f4b3a1;--project-deep:#9b2d48;--project-accent:#fff0b8;position:relative;padding:34px;border:1px solid #d5d8cf;border-radius:34px;background:linear-gradient(145deg,color-mix(in srgb,var(--project-bg) 30%,#f7f7f3),#eceee7);transition:background .65s ease}.page-player-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:24px}.page-player-header small{font-size:9px;letter-spacing:.16em;color:#657061}.page-player-header h4{margin:8px 0 0;font-size:clamp(28px,4vw,52px);letter-spacing:-2px}.player-count{display:flex;align-items:baseline;gap:6px;color:#667063}.player-count b{font-size:46px;line-height:1;color:var(--project-deep)}.player-count span{font-size:12px}.page-player-stage{position:relative;min-height:610px;padding:48px 76px 68px;border-radius:27px;overflow:hidden;background:radial-gradient(circle at 50% 15%,rgba(255,255,255,.8),transparent 34%),linear-gradient(145deg,var(--project-bg),color-mix(in srgb,var(--project-deep) 78%,#10110f));transition:background .65s ease}.page-player-stage:after{content:"";position:absolute;left:7%;right:7%;bottom:28px;height:26px;border-radius:50%;background:rgba(0,0,0,.25);filter:blur(20px)}.device-gallery{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center;gap:55px;min-height:485px}.real-phone{position:relative;flex:0 0 205px;height:438px;padding:14px 10px 18px;border:3px solid #3a3b3b;border-radius:42px;background:linear-gradient(115deg,#202221,#707270 42%,#161817 58%,#555754);box-shadow:inset 0 0 0 2px #0b0c0b,0 28px 55px rgba(0,0,0,.38)}.real-phone:before,.real-phone:after{content:"";position:absolute;right:-6px;width:4px;background:#282928;border-radius:3px}.real-phone:before{top:105px;height:62px}.real-phone:after{top:182px;height:42px}.phone-speaker{position:absolute;z-index:3;top:12px;left:50%;width:72px;height:21px;border-radius:0 0 15px 15px;background:#080908;transform:translateX(-50%)}.phone-camera{position:absolute;z-index:4;top:17px;left:calc(50% + 21px);width:6px;height:6px;border-radius:50%;background:#27394e}.phone-home{position:absolute;z-index:3;bottom:8px;left:50%;width:72px;height:4px;border-radius:4px;background:#ddd;transform:translateX(-50%)}.device-screen{position:relative;overflow:hidden;background:#fff}.real-phone .device-screen{height:100%;border-radius:31px}.real-monitor{position:relative;flex:1;max-width:780px;padding:18px 18px 0;border:4px solid #363837;border-radius:28px 28px 18px 18px;background:linear-gradient(145deg,#242625,#6d706d 45%,#1b1c1b 70%);box-shadow:inset 0 0 0 2px #0c0d0c,0 32px 65px rgba(0,0,0,.4)}.monitor-camera{position:absolute;z-index:3;top:8px;left:50%;width:6px;height:6px;border-radius:50%;background:#151716;box-shadow:inset 0 0 0 1px #687168}.real-monitor .device-screen{height:388px;border-radius:10px 10px 2px 2px}.monitor-chin{height:46px;display:grid;place-items:center;color:#b9bcb8;font-size:7px;letter-spacing:.18em}.monitor-neck{position:absolute;left:50%;bottom:-67px;width:105px;height:68px;background:linear-gradient(90deg,#393b39,#b4b6b2 48%,#444644);clip-path:polygon(24% 0,76% 0,92% 100%,8% 100%);transform:translateX(-50%)}.monitor-base{position:absolute;left:50%;bottom:-78px;width:230px;height:14px;border-radius:50% 50% 6px 6px;background:linear-gradient(#a9aca8,#3b3d3b);transform:translateX(-50%);box-shadow:0 10px 12px rgba(0,0,0,.25)}.mock-long-page{position:absolute;left:0;top:0;width:100%;will-change:transform;transform:translate3d(0,0,0);background-color:#fff}.mock-desktop-page{height:1280px;background:linear-gradient(180deg,var(--project-deep) 0 22%,#fff 22% 42%,var(--project-accent) 42% 59%,#f4f5ef 59% 78%,var(--project-deep) 78% 100%)}.mock-mobile-page{height:1480px;background:linear-gradient(180deg,var(--project-deep) 0 18%,#fff 18% 38%,var(--project-accent) 38% 57%,#f4f5ef 57% 78%,var(--project-deep) 78% 100%)}.mock-long-page:before{content:attr(data-label);position:absolute;left:7%;top:6%;right:7%;color:#fff;font-size:clamp(19px,3vw,44px);font-weight:700;line-height:.95;letter-spacing:-1px}.mock-long-page:after{content:"XPPen · EVENT PAGE   /   VIEW THE FULL EXPERIENCE";position:absolute;left:7%;right:7%;top:27%;height:25%;padding:7%;border-radius:15px;background:repeating-linear-gradient(90deg,rgba(20,20,20,.06) 0 1px,transparent 1px 70px),linear-gradient(145deg,#fff,#e9ece5);color:#4d554b;font-size:9px;letter-spacing:.12em;box-sizing:border-box}.mock-mobile-page:before{font-size:26px;top:7%}.mock-mobile-page:after{top:23%;height:28%;font-size:7px}.player-arrow{position:absolute;z-index:5;top:50%;width:48px;height:70px;border:0;border-radius:14px;background:rgba(247,247,243,.9);color:#171917;font-size:42px;line-height:1;cursor:pointer;transform:translateY(-50%);box-shadow:0 14px 28px rgba(0,0,0,.14);transition:transform .25s,background .25s}.player-arrow:hover{background:#fff;transform:translateY(-50%) scale(1.06)}.player-prev{left:18px}.player-next{right:18px}.project-summary{display:grid;grid-template-columns:1.2fr .8fr 1.2fr;border-bottom:1px solid #cbd0c5}.project-summary div{padding:25px 28px;border-right:1px solid #cbd0c5}.project-summary div:last-child{border:0}.project-summary span{display:block;margin-bottom:9px;color:var(--project-deep);font-size:9px;font-weight:700;letter-spacing:.12em}.project-summary p{margin:0;color:#555d52;font-size:12px;line-height:1.65}.player-timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;padding-top:25px}.timeline-item{position:relative;padding:0 0 23px;border:0;background:none;color:#848a81;cursor:pointer;text-align:left}.timeline-item:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;border-radius:4px;background:#d8dcd3}.timeline-item i{position:absolute;z-index:1;left:0;top:0;width:0;height:4px;border-radius:4px;background:var(--project-deep)}.timeline-item span{position:absolute;left:0;bottom:0;font-size:9px}.timeline-item.is-complete i{width:100%}.timeline-item.is-active{color:var(--project-deep)}.timeline-item.is-active i{width:var(--timeline-progress,0%)}.page-player.is-transitioning .device-gallery,.page-player.is-transitioning .project-summary,.page-player.is-transitioning .page-player-header{opacity:.25;transform:translateY(8px)}.device-gallery,.project-summary,.page-player-header{transition:opacity .28s,transform .28s}
+    @media(max-width:800px){.page-player{padding:20px;border-radius:23px}.page-player-header{align-items:flex-start}.page-player-stage{min-height:780px;padding:34px 48px 55px}.device-gallery{flex-direction:column;align-items:center;gap:40px;min-height:680px}.real-phone{order:2;flex-basis:auto;width:145px;height:300px;border-radius:31px}.phone-speaker{top:10px;width:54px;height:16px}.real-monitor{order:1;width:100%;padding:11px 11px 0;border-radius:19px}.real-monitor .device-screen{height:220px}.monitor-chin{height:32px}.monitor-neck{bottom:-43px;width:70px;height:44px}.monitor-base{bottom:-50px;width:150px;height:10px}.player-arrow{top:43%;width:38px;height:58px}.player-prev{left:6px}.player-next{right:6px}.project-summary{grid-template-columns:1fr}.project-summary div{padding:17px 5px;border-right:0;border-bottom:1px solid #cbd0c5}.project-summary div:last-child{border-bottom:0}.player-timeline{gap:6px}.mock-desktop-page{height:850px}.mock-mobile-page{height:1050px}}
+    .portfolio-intro{grid-template-columns:1fr}.portfolio-intro>div{max-width:900px}.page-projects>.portfolio-block-head{display:none}.monitor-neck,.monitor-base,.project-summary{display:none!important}.page-player-stage{padding-bottom:48px}.player-timeline{padding-top:28px}.device-gallery{min-height:485px}
+    .mock-long-page{display:block;width:100%;height:auto;max-width:none;background:none}.mock-long-page:before,.mock-long-page:after{display:none!important}
+    .banner-item>img{display:block;width:100%;height:100%;object-fit:cover}.banner-item .banner-index{position:absolute;z-index:2;right:10px;bottom:9px;padding:5px 8px;border-radius:999px;background:rgba(0,0,0,.58);color:#fff;font-size:8px;letter-spacing:.12em;backdrop-filter:blur(8px)}
+    .social-poster{padding:0;overflow:hidden;background:#e8ebe4}.social-poster:before{display:none}.social-poster img{display:block;width:100%;height:100%;object-fit:cover}
+    .project-modal-panel{width:min(1200px,94vw)}.project-modal-visual.has-gallery{height:auto;min-height:0;padding:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:#070807}.project-modal-visual.has-gallery img{display:block;width:100%;height:auto;border-radius:10px;background:#171917}.project-modal-visual.has-gallery.is-banner-gallery{grid-template-columns:1fr;padding:20px}.project-modal-visual.has-gallery.is-banner-gallery img{border-radius:8px}.project-modal-copy p{margin-bottom:0}
+    @media(max-width:800px){.project-modal-visual.has-gallery{grid-template-columns:1fr;padding:10px;gap:10px}.project-modal-copy{padding:25px 22px 32px}}
+    .page-player{padding-left:68px;padding-right:68px}.page-player-stage{overflow:visible}.player-prev{left:-58px}.player-next{right:-58px}
+    .player-scrub-control{position:absolute;z-index:7;left:18px;top:38px;bottom:38px;display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff}.player-toggle{flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:grid;place-items:center;background:rgba(10,11,10,.62);color:#fff;font-size:13px;cursor:pointer;backdrop-filter:blur(10px)}.player-toggle:hover{background:#fff;color:#171917}.player-scrubber{flex:1;width:22px;min-height:260px;writing-mode:vertical-lr;direction:rtl;accent-color:var(--project-deep);cursor:ns-resize}.player-progress-value{min-width:38px;padding:4px 5px;border-radius:999px;background:rgba(10,11,10,.55);color:#fff;text-align:center;font-size:8px;letter-spacing:.06em;backdrop-filter:blur(8px)}.device-gallery{cursor:grab}.device-gallery.is-scrubbing{cursor:grabbing;user-select:none}.device-gallery img{pointer-events:none;user-select:none}
+    @media(max-width:800px){.page-player{padding-left:42px;padding-right:42px}.player-prev{left:-38px}.player-next{right:-38px}.player-arrow{width:34px;height:52px;font-size:34px}.player-scrub-control{left:7px;top:35px;bottom:35px}.player-toggle{width:30px;height:30px}.player-scrubber{width:18px;min-height:190px}.player-progress-value{min-width:32px;font-size:7px}}
+    .banner-item{width:470px;aspect-ratio:auto;overflow:visible;border-radius:0;box-shadow:none;background:transparent}.banner-item>img{width:100%;height:auto;aspect-ratio:2560/853;object-fit:contain;border-radius:5px;box-shadow:0 18px 42px rgba(0,0,0,.34)}.banner-item .banner-index{position:static;display:block;width:max-content;margin-top:7px;padding:0;border-radius:0;background:none;color:#858b83;font-size:8px;letter-spacing:.12em;backdrop-filter:none}.banner-item:hover{filter:brightness(1.05)}
+    .social-poster{aspect-ratio:auto;border-radius:8px}.social-poster img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:7px}.project-modal-visual.has-gallery img{border-radius:6px}.project-modal-visual.has-gallery.is-banner-gallery img{border-radius:4px}
+    @media(max-width:800px){.banner-item{width:330px}.banner-item>img{border-radius:4px}.social-poster{border-radius:7px}.social-poster img{border-radius:6px}}
+    .page-player{padding:0 64px 26px;border:0;border-radius:0;background:transparent}.page-player-header{margin-bottom:34px}.page-player-stage{min-height:0;padding:12px 64px 28px;border-radius:0;background:transparent;overflow:visible}.page-player-stage:after{left:12%;right:3%;bottom:8px;height:22px;background:rgba(37,40,36,.18);filter:blur(22px)}
+    .device-gallery{display:grid;grid-template-columns:minmax(150px,250px) minmax(0,1fr);align-items:center;justify-content:center;gap:clamp(22px,2.6vw,42px);width:100%;min-height:0;cursor:default}.device-gallery.is-scrubbing{cursor:default}.real-phone{box-sizing:border-box;width:100%;height:auto;aspect-ratio:390/844;flex:none;padding:6px;border:2px solid #b7b7b2;border-radius:36px;background:linear-gradient(105deg,#d9d9d5,#f9f9f7 18%,#9c9c98 48%,#f4f4f0 76%,#8e8e8a);box-shadow:inset 0 0 0 2px #0a0a0a,0 28px 55px rgba(35,38,34,.24)}.real-phone:before{right:-5px;top:150px;width:3px;height:72px;background:#858580}.real-phone:after{right:auto;left:-5px;top:112px;width:3px;height:42px;background:#858580;box-shadow:0 58px 0 #858580,0 112px 0 #858580}.real-phone .device-screen{height:100%;border-radius:30px;background:#fff}.phone-speaker{top:13px;width:72px;height:20px;border-radius:999px;background:#050505}.phone-camera{display:none}.phone-home{display:none}
+    .real-monitor{box-sizing:border-box;width:100%;max-width:none;height:auto;aspect-ratio:4/3;flex:none;padding:8px;border:2px solid #a7a8a4;border-radius:24px;background:linear-gradient(135deg,#d8d9d5,#f6f6f3 15%,#999b98 48%,#efefeb 82%,#8d8e8a);box-shadow:inset 0 0 0 3px #111,0 32px 62px rgba(35,38,34,.22)}.real-monitor .device-screen{height:100%;border-radius:17px;background:#fff}.monitor-camera{top:4px;width:5px;height:5px;background:#161817;box-shadow:0 0 0 1px #777}.monitor-chin{display:none}.mock-long-page{transform:translate3d(0,0,0);transition:none}.page-player.is-transitioning .device-gallery,.page-player.is-transitioning .page-player-header{opacity:0;transform:translateY(10px)}.device-gallery,.page-player-header{transition:opacity .42s ease,transform .42s ease}
+    .player-arrow{top:50%;width:42px;height:58px;border-radius:8px;background:#fff;color:#171917;box-shadow:0 14px 35px rgba(30,34,29,.13)}.player-prev{left:7px}.player-next{right:7px}
+    @media(max-width:800px){.page-player{padding:0 20px 16px}.page-player-header{margin-bottom:24px}.page-player-header h4{font-size:clamp(22px,7vw,34px);letter-spacing:-1.2px}.player-count b{font-size:34px}.page-player-stage{padding:6px 30px 20px}.device-gallery{grid-template-columns:minmax(0,29fr) minmax(0,71fr);gap:8px;width:100%;align-items:center}.real-phone{order:0;width:100%;height:auto;border-radius:clamp(13px,4.8vw,20px);padding:3px}.real-phone .device-screen{border-radius:clamp(10px,4vw,16px)}.phone-speaker{top:5px;width:32%;height:7px}.real-phone:before{right:-2px;top:35%;width:1px;height:13%}.real-phone:after{left:-2px;top:25%;width:1px;height:8%;box-shadow:0 18px 0 #858580,0 35px 0 #858580}.real-monitor{order:0;width:100%;height:auto;padding:4px;border-radius:clamp(9px,3.4vw,15px)}.real-monitor .device-screen{border-radius:clamp(7px,2.7vw,12px)}.monitor-camera{top:2px;width:3px;height:3px}.player-arrow{width:28px;height:42px;font-size:27px;border-radius:7px}.player-prev{left:-3px}.player-next{right:-3px}}
+    .page-player-header{display:block}.project-tabs{display:flex;gap:10px;width:100%;overflow-x:auto;padding:2px 1px 8px;scrollbar-width:none}.project-tabs::-webkit-scrollbar{display:none}.project-tab{flex:1 0 max-content;min-height:42px;padding:10px 18px;border:1px solid #aeb4aa;border-radius:8px;background:transparent;color:#596156;font:600 11px/1.2 inherit;letter-spacing:.02em;cursor:pointer;transition:color .3s,border-color .3s,background .3s}.project-tab:hover{border-color:var(--project-deep);color:var(--project-deep)}.project-tab.is-active{border-color:var(--project-deep);background:var(--project-deep);color:#fff;box-shadow:none}
+    .device-gallery{grid-template-columns:minmax(170px,275px) minmax(0,1fr)}.device-unit{display:grid;grid-template-columns:minmax(0,1fr) 16px;align-items:center;gap:8px;width:100%;min-width:0}.device-scroll-control{align-self:center;height:72%;min-height:170px;display:grid;grid-template-rows:11px minmax(0,1fr) 11px;place-items:center;color:#777f74;cursor:pointer}.device-scroll-control:before{content:"▲";font-size:7px;line-height:1}.device-scroll-control:after{content:"▼";font-size:7px;line-height:1}.device-scrollbar{-webkit-appearance:none;appearance:none;writing-mode:vertical-lr;direction:rtl;width:16px;height:100%;margin:0;background:transparent;cursor:ns-resize;accent-color:var(--project-deep)}.device-scrollbar::-webkit-slider-runnable-track{width:5px;height:100%;border-radius:999px;background:#d4d8cf}.device-scrollbar::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:30px;border:2px solid #f7f7f3;border-radius:999px;background:var(--project-deep);box-shadow:0 2px 8px rgba(28,31,27,.2)}.device-scrollbar:focus-visible{outline:2px solid var(--project-deep);outline-offset:2px;border-radius:999px}.mock-long-page{transition:transform .08s linear}
+    @media(max-width:800px){.project-tabs{gap:6px;margin:0 -2px;padding-bottom:6px}.project-tab{flex:0 0 auto;min-height:34px;padding:8px 10px;border-radius:6px;font-size:9px}.device-gallery{grid-template-columns:minmax(0,31fr) minmax(0,69fr);gap:7px}.device-unit{grid-template-columns:minmax(0,1fr) 10px;gap:3px}.device-scroll-control{height:70%;min-height:60px;grid-template-rows:7px minmax(0,1fr) 7px}.device-scroll-control:before,.device-scroll-control:after{font-size:5px}.device-scrollbar{width:10px}.device-scrollbar::-webkit-slider-runnable-track{width:3px}.device-scrollbar::-webkit-slider-thumb{width:8px;height:17px;border-width:1px}}
+    .page-projects{padding-top:54px}.page-player-header{margin-bottom:28px}.device-gallery{display:block;max-width:960px;margin:0 auto}.device-unit-phone{display:none}.device-unit-tablet{display:grid;grid-template-columns:minmax(0,1fr) 22px;gap:12px}.device-scroll-control{box-sizing:border-box;width:20px;height:68%;min-height:190px;padding:8px 0;border:1px solid #d7dbd2;border-radius:999px;grid-template-rows:9px minmax(0,1fr) 9px;background:rgba(255,255,252,.72);box-shadow:0 8px 22px rgba(45,51,43,.08);color:#697166}.device-scroll-control:before{content:"⌃";font-size:10px}.device-scroll-control:after{content:"⌄";font-size:10px}.device-scrollbar{direction:ltr;width:12px}.device-scrollbar::-webkit-slider-runnable-track{width:3px;background:linear-gradient(180deg,color-mix(in srgb,var(--project-deep) 34%,#d8dcd4),#d8dcd4);box-shadow:inset 0 0 0 1px rgba(77,84,73,.05)}.device-scrollbar::-webkit-slider-thumb{width:11px;height:24px;margin-left:-4px;border:2px solid #fff;background:var(--project-deep);box-shadow:0 2px 7px rgba(25,29,24,.24)}
+    @media(max-width:800px){.page-projects{padding-top:42px}.page-player-header{margin-bottom:19px}.project-tabs{padding-bottom:4px}.page-player-stage{padding:5px 38px 18px}.device-gallery{display:block;max-width:245px}.device-unit-tablet{display:none}.device-unit-phone{display:grid;grid-template-columns:minmax(0,1fr) 17px;gap:8px}.real-phone{max-width:none}.device-scroll-control{width:15px;height:72%;min-height:100px;padding:6px 0;grid-template-rows:7px minmax(0,1fr) 7px}.device-scroll-control:before,.device-scroll-control:after{font-size:7px}.device-scrollbar{width:9px}.device-scrollbar::-webkit-slider-runnable-track{width:2px}.device-scrollbar::-webkit-slider-thumb{width:8px;height:19px;margin-left:-3px;border-width:1px}.player-prev{left:-2px}.player-next{right:-2px}}
+    /* Fit the complete 16:10 artwork, including the carousel's curved edges. */
+    .hero{min-height:calc(710px + min(26.875vw,387.5px));padding-bottom:calc(100px + min(26.875vw,387.5px))}
+    .hero-showcase{height:calc(100px + min(26.875vw,387.5px))}
+    .showcase-card:before{box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+    @media(max-width:800px){.hero{min-height:800px;padding-bottom:calc(130px + min(26.875vw,387.5px))}}
+  </style>
+  <link rel="stylesheet" href="layout-polish.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">ahui<span>®</span></a>
+      <div class="nav-links">
+        <a href="#about">个人简介</a><a href="#experience">工作履历</a><a href="#portfolio">作品展示</a><a href="#journal">能力拓展</a>
+      </div>
+      <a class="pill pill-dark interactive-pill" href="#services">找我合作 <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero dark-section">
+      <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> 跨境电商设计师&nbsp;&nbsp;·&nbsp;&nbsp;国内电商设计</p>
+        <h1>I'm Ahui<br><em>and this is my visual portfolio.</em></h1>
+        <p class="hero-intro">我是一个拥有多行业、多平台、丰富视觉经验的平面设计师</p>
+        <div class="hero-actions"><a class="pill pill-lime interactive-pill" href="#portfolio">查看作品 <span>↓</span></a><a class="text-link interactive-link" href="#services">找我合作 <span>↗</span></a></div>
+      </div>
+      <div class="hero-showcase" aria-label="精选作品循环展示">
+        <div class="showcase-track">
+          <div class="showcase-group">
+            <div class="showcase-card"><img src="assets/hero/hero-01.webp" alt="蓝色产品礼盒活动视觉" draggable="false" fetchpriority="high"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-02.webp" alt="黄色产品礼盒活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-03.webp" alt="黑色星期五活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-04.webp" alt="Monster Doodle 怪兽绘画活动" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-05.webp" alt="社区绘画比赛活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-06.webp" alt="XPPen × Fenix 足球活动视觉" draggable="false"></div>
+          </div>
+          <div class="showcase-group" aria-hidden="true">
+            <div class="showcase-card"><img src="assets/hero/hero-01.webp" alt="蓝色产品礼盒活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-02.webp" alt="黄色产品礼盒活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-03.webp" alt="黑色星期五活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-04.webp" alt="Monster Doodle 怪兽绘画活动" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-05.webp" alt="社区绘画比赛活动视觉" draggable="false"></div>
+            <div class="showcase-card"><img src="assets/hero/hero-06.webp" alt="XPPen × Fenix 足球活动视觉" draggable="false"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-meta"><span>SHENZHEN · CHINA</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="ticker" aria-label="服务范围">
+      <div class="ticker-track"><div class="ticker-group"><span>电商设计</span><i>✦</i><span>产品设计</span><i>✦</i><span>活动设计</span><i>✦</i><span>社媒设计</span><i>✦</i><span>亚马逊设计</span><i>✦</i></div><div class="ticker-group" aria-hidden="true"><span>电商设计</span><i>✦</i><span>产品设计</span><i>✦</i><span>活动设计</span><i>✦</i><span>社媒设计</span><i>✦</i><span>亚马逊设计</span><i>✦</i></div></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-title reveal"><p class="kicker">01 / ABOUT ME</p><h2>Hi, I'm<br><em>hui yu long</em></h2></div>
+      <div class="about-grid">
+        <div class="portrait-card reveal"><div class="portrait-art"><img src="assets/profile-photo-web.webp" alt="Ahui 的个人照片"></div><div><strong>AHUI / HUI YU LONG</strong><span>E-commerce visual designer</span></div></div>
+        <div class="about-copy reveal">
+          <div class="about-highlights"><div class="highlight"><b>8+</b><span>年视觉设计经验</span></div></div>
+          <p class="profile-intro">拥有多年国内外电商平台的设计经验，擅长活动创意策划及落地执行，精通线上线下各类平面设计与三维视觉效果制作；能够从用户视角出发洞察需求，结合产品与商业目的进行视觉表达，在标准化的品牌体系中落地创意新可能。</p>
+          <div class="about-info-grid">
+            <div class="info-item"><span>当前身份</span><strong>跨境电商设计师 · 国内电商设计</strong></div>
+            <div class="info-item"><span>擅长方向</span><strong>国内外主流电商平台的线上设计 / 平面设计 / 产品渲染 / 摄影摄像 / AI 辅助设计</strong></div>
+            <div class="info-item"><span>所在地</span><strong>深圳 · 龙华</strong></div>
+            <div class="info-item"><span>学历</span><strong>大专</strong></div>
+          </div>
+          <div class="about-skills"><span>精通技能</span><div class="skill-tags"><span>Photoshop</span><span>Illustrator</span><span>C4D</span><span>KeyShot</span><span>AIGC</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section" id="experience">
+      <div class="section-head reveal"><p class="kicker">02 / ABOUT WORK</p><h2>我的工作履历<br><em>职业的成长脉络。</em></h2></div>
+      <div class="career-list">
+        <article class="career-entry reveal">
+          <div class="career-visual"><img class="career-image" src="assets/hanvon-ugee-web.webp" alt="汉王友基公司与产品介绍"></div>
+          <div class="career-copy"><span class="career-label">WORK EXPERIENCE 01</span><h3>深圳市汉王友基科技有限公司</h3><p class="career-role">跨境电商设计师</p><p class="career-date">2025年4月—至今｜深圳</p><p class="career-summary">任职于 XPPen 品牌的电商视觉设计岗位，负责欧洲、美洲、东南亚等十几个国家的线上及线下图片需求；优化过独立站页面，策划并执行过大型线上区域活动；参与过 Instagram、X 等海外主流社交媒体的推广活动，也协助承接国内小红书等平台的推广活动。</p><div class="career-duties"><h4>主要职责</h4><ul><li>负责品牌商城、独立站与 Amazon 平台的活动 KV、页面、产品主图及营销物料。</li><li>根据不同国家和地区需求完成多语言页面与视觉素材适配。</li><li>协作东南亚及日本、韩国市场的电商页面和推广设计。</li><li>输出 Facebook、X、Instagram 素材，并参与展会、IP 联名及绘画比赛项目。</li><li>使用 Photoshop、Illustrator、C4D、KeyShot 完成平面与三维视觉。</li></ul></div><div class="career-tags"><span>电商视觉</span><span>活动营销</span><span>社媒设计</span><span>三维制作</span></div></div>
+        </article>
+        <article class="career-entry reverse reveal">
+          <div class="career-copy"><span class="career-label">WORK EXPERIENCE 02</span><h3>致欧家居科技股份有限公司</h3><p class="career-role">Amazon 平面设计师</p><p class="career-date">2023年7月—2024年5月｜深圳</p><p class="career-summary">负责家居生活类产品在 Amazon、Wayfair 及 Shopee 等海外电商平台的视觉设计，完成产品从视觉方案到页面落地的完整设计流程。</p><div class="career-duties"><h4>主要职责</h4><ul><li>根据产品卖点、文案和项目需求，独立完成整体视觉方案。</li><li>负责 Amazon 产品主图、副图及 A+ 页面设计，并参与 Wayfair、Shopee 等平台的视觉设计。</li><li>对接摄影师和渲染师，明确产品拍摄、使用场景及渲染素材需求。</li><li>完成产品图片精修、场景合成、信息排版及最终页面输出。</li><li>结合产品功能、应用场景和海外消费者浏览习惯，将产品卖点转化为清晰的视觉表达。</li><li>根据不同海外电商平台规范，完成视觉内容调整与适配。</li></ul></div><div class="career-tags"><span>Amazon</span><span>A+ 页面</span><span>家居产品</span><span>海外电商</span></div></div>
+          <div class="career-visual"><img class="career-image" src="assets/songmics-home-web.webp" alt="致欧家居公司介绍"></div>
+        </article>
+        <article class="career-entry reveal">
+          <div class="career-visual"><img class="career-image" src="assets/ugreen-web.webp" alt="绿联科技公司与产品介绍"></div>
+          <div class="career-copy"><span class="career-label">WORK EXPERIENCE 03</span><h3>绿联科技股份有限公司</h3><p class="career-role">国内电商平面设计师</p><p class="career-date">2021年5月—2023年5月｜深圳</p><p class="career-summary">负责绿联品牌天猫旗舰店及京东自营店的电商视觉设计，涵盖充电器、数据线、移动存储、读卡器、HDMI 线及手机配件等 3C 数码产品。</p><div class="career-duties"><h4>主要职责与成果</h4><ul><li>独立完成产品详情页的视觉构思、信息编排、页面节奏、产品精修、场景合成及版式设计。</li><li>根据页面方案对接摄影师与渲染师，明确素材需求，并负责后续精修与视觉合成。</li><li>负责天猫、京东产品主图及详情页落地，协助完成推广主图优化。</li><li>参与公司重点氮化镓充电器系列的产品详情页设计。</li><li>独立完成苹果设备编织数据线页面设计，上线后获得良好业务反馈。</li><li>独立完成读卡器产品详情页设计；截至 2026 年 9 月，该产品仍位列京东读卡器类目销量第一。</li></ul></div><div class="career-tags"><span>天猫</span><span>京东</span><span>3C 数码</span><span>详情页设计</span></div></div>
+        </article>
+        <article class="career-entry reverse reveal">
+          <div class="career-copy"><span class="career-label">WORK EXPERIENCE 04</span><h3>深圳市麦凯莱科技有限公司</h3><p class="career-role">电商平面设计师</p><p class="career-date">2020年3月—2021年5月｜深圳</p><p class="career-summary">负责公司代理护肤品牌及自研男士洗护品牌的天猫电商视觉设计，参与店铺日常运营、品牌升级和大型营销活动。</p><div class="career-duties"><h4>主要职责</h4><ul><li>独立完成天猫店铺 PC 端、移动端、产品详情页、活动页面及线上推广物料设计。</li><li>根据产品卖点和活动需求，完成页面视觉设计及最终落地。</li><li>参与品牌换季、店铺改版、页面装修及视觉风格调整。</li><li>与摄影师、渲染师及运营团队协作，完成产品素材和营销活动设计。</li><li>参与大型电商活动视觉设计，并负责自研品牌初期的店铺视觉搭建。</li></ul></div><div class="career-tags"><span>天猫电商</span><span>美妆个护</span><span>活动页面</span><span>店铺视觉</span></div></div>
+          <div class="career-visual"><img class="career-image" src="assets/mega-combine-web.webp" alt="麦凯莱公司介绍"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <div class="portfolio-intro reveal">
+        <div><p class="kicker">03 / SELECTED WORK</p><h2>近期作品案例<br><em>营销推广活动的作品案例</em></h2></div>
+      </div>
+      <section class="portfolio-block page-projects" id="page-projects">
+        <div class="portfolio-block-head reveal"><div><span>01</span><h3>页面设计</h3></div><p>五个项目通过同一组真实设备样机均速切换。PC 与移动端页面保持在活动首页，便于快速浏览各项目的整体视觉。</p></div>
+        <div class="page-player reveal" aria-label="页面设计项目播放器">
+          <header class="page-player-header">
+            <div class="project-tabs" role="tablist" aria-label="页面设计项目">
+              <button class="project-tab is-active" type="button" role="tab" aria-selected="true" data-project-index="0">01 绘画比赛</button>
+              <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-index="1">02 球衣挑战</button>
+              <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-index="2">03 怪兽绘画</button>
+              <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-index="3">04 产品定制</button>
+              <button class="project-tab" type="button" role="tab" aria-selected="false" data-project-index="4">05 速卖通 618</button>
+            </div>
+          </header>
+          <div class="page-player-stage">
+            <button class="player-arrow player-prev" type="button" aria-label="上一个项目">‹</button>
+            <div class="device-gallery">
+              <div class="device-unit device-unit-phone">
+                <div class="real-phone" aria-label="移动端页面样机">
+                  <div class="device-screen phone-screen-scroll"><img class="mock-long-page mock-mobile-page" src="assets/portfolio/pages/project-01-mobile.webp" alt="Magic Pro 13 社区绘画比赛移动端页面"></div>
+                </div>
+                <label class="device-scroll-control" aria-label="滑动查看移动端完整页面"><input class="device-scrollbar phone-page-scrollbar" type="range" min="0" max="1000" value="0" aria-label="移动端页面纵向进度"></label>
+              </div>
+              <div class="device-unit device-unit-tablet">
+                <div class="real-monitor" aria-label="iPad 页面样机">
+                  <div class="monitor-camera"></div>
+                  <div class="device-screen monitor-screen-scroll"><img class="mock-long-page mock-desktop-page" src="assets/portfolio/pages/project-01-desktop.webp" alt="Magic Pro 13 社区绘画比赛 PC 页面"></div>
+                </div>
+                <label class="device-scroll-control" aria-label="滑动查看桌面端完整页面"><input class="device-scrollbar desktop-page-scrollbar" type="range" min="0" max="1000" value="0" aria-label="桌面端页面纵向进度"></label>
+              </div>
+            </div>
+            <button class="player-arrow player-next" type="button" aria-label="下一个项目">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-block banner-gallery" id="banner-gallery">
+        <div class="portfolio-block-head light reveal"><div><span>02</span><h3>线上商城的活动 Banner</h3></div><p>父亲节、黑色星期五、Prime Day 会员日、东南亚商城秒杀活动。</p></div>
+        <div class="banner-row"><div class="banner-track banner-left"></div></div>
+        <div class="banner-row"><div class="banner-track banner-right"></div></div>
+        <div class="banner-legend"><span><i></i>活动 Banner · 7</span><span><i></i>秒杀 Banner · 8</span></div>
+      </section>
+
+      <section class="portfolio-block social-projects" id="social-projects">
+        <div class="portfolio-block-head reveal"><div><span>03</span><h3>国内社媒推广活动</h3></div><p>多个国内社媒推广活动的完整作品展示，点击可查阅招募、规则、流程与奖项等内容。</p></div>
+        <div class="social-stage reveal" aria-roledescription="carousel" aria-label="小红书活动项目轮播">
+          <button class="social-stage-arrow social-stage-prev" type="button" aria-label="上一个活动">‹</button>
+          <div class="social-deck">
+            <button class="social-deck-card" type="button" data-social-card="0" aria-label="AU14 体验官活动，7 张活动内容"><span class="social-card-frame"><img src="assets/portfolio/social/project-01-01.webp" alt="AU14 体验官活动封面" loading="lazy"></span></button>
+            <button class="social-deck-card" type="button" data-social-card="1" aria-label="AU14 新品上市品牌联动，4 张活动内容"><span class="social-card-frame"><img src="assets/portfolio/social/project-02-01.webp" alt="AU14 新品上市品牌联动封面" loading="lazy"></span></button>
+            <button class="social-deck-card" type="button" data-social-card="2" aria-label="XPPen Color Path UGC 活动，5 张活动内容"><span class="social-card-frame"><img src="assets/portfolio/social/project-03-01.webp" alt="Color Path UGC 活动封面" loading="lazy"></span></button>
+            <button class="social-deck-card" type="button" data-social-card="3" aria-label="XPPen 官方社媒 UGC 活动，5 张活动内容"><span class="social-card-frame"><img src="assets/portfolio/social/project-04-01.webp" alt="XPPen 官方社媒 UGC 活动封面" loading="lazy"></span></button>
+            <button class="social-deck-card" type="button" data-social-card="4" aria-label="剪辑控制台活动，7 张活动内容"><span class="social-card-frame"><img src="assets/portfolio/social/project-05-02.webp" alt="Pilot Pro 先遣创作者计划活动封面" loading="lazy"></span></button>
+          </div>
+          <button class="social-stage-arrow social-stage-next" type="button" aria-label="下一个活动">›</button>
+        </div>
+        <div class="social-stage-meta" aria-live="polite">
+          <small>REDNOTE CAMPAIGN <b id="social-stage-number">03</b></small>
+          <h4 id="social-stage-title">XPPen Color Path UGC 活动</h4>
+          <p id="social-stage-count">5 张活动内容</p>
+          <div class="social-stage-dots" role="group" aria-label="选择活动项目"></div>
+          <button class="social-stage-open" type="button">查看完整项目 <span>↗</span></button>
+        </div>
+      </section>
+
+      <section class="portfolio-block archive-projects" id="archive-projects">
+        <div class="portfolio-block-head reveal"><div><span>04</span><h3>过往作品归档</h3></div><p>致欧家居与绿联科技两份工作的作品集合，点击可查阅全部。</p></div>
+        <div class="archive-grid">
+          <a class="archive-entry reveal" href="portfolio-viewer.html?portfolio=amazon" aria-label="打开海外电商与家居视觉完整作品集">
+            <div class="archive-cover"><img src="assets/portfolio/archive/archive-amazon-home-cover.png" alt="Amazon 家居作品集封面" loading="lazy"></div>
+            <div class="archive-meta"><h4>海外电商与家居视觉</h4><p>Amazon、A+ 页面、家居产品视觉与海外平台适配。</p><span>查看完整作品集 ↗</span></div>
+          </a>
+          <a class="archive-entry reveal" href="portfolio-viewer.html?portfolio=3c" aria-label="打开 3C 数码与国内电商完整作品集">
+            <div class="archive-cover"><img src="assets/portfolio/archive/archive-3c-cover.png" alt="3C 数码作品集封面" loading="lazy"></div>
+            <div class="archive-meta"><h4>3C 数码与国内电商</h4><p>天猫、京东、3C 产品详情页与营销活动视觉。</p><span>查看完整作品集 ↗</span></div>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <section class="capabilities service-offer dark-section" id="services">
+      <header class="service-offer-head reveal">
+        <p class="kicker">04 / DESIGN SERVICES</p>
+        <div class="service-title-row">
+          <h2>找我合作<br><em>承接电商平面类线上线下设计需求</em></h2>
+          <p>从长期视觉支持到单次营销项目，围绕实际业务需求提供清晰、可靠并按时交付的设计服务。</p>
+        </div>
+      </header>
+
+      <div class="service-proof-grid">
+        <article class="proof-card experience-proof reveal">
+          <div class="experience-visual" aria-hidden="true">
+            <div class="timeline-card timeline-card-a"><i></i><b>2017</b></div>
+            <div class="timeline-card timeline-card-b"><i></i><b>2020</b></div>
+            <div class="timeline-card timeline-card-main"><strong>8+</strong></div>
+            <div class="timeline-card timeline-card-c"><i></i><b>2023</b></div>
+            <div class="timeline-card timeline-card-d"><i></i><b>2026</b></div>
+          </div>
+          <div class="proof-copy"><h3>8+ 年视觉设计经验</h3><p>从 2017 年广告设计专业毕业后，一直从事大学所学专业相关的工作。从早期的微信小程序电商内容设计，到淘宝、京东、天猫，再到后来的亚马逊与独立商城，工作经历与互联网生态的发展同步。</p></div>
+        </article>
+
+        <article class="proof-card cases-proof reveal">
+          <div class="case-tag-cloud" aria-hidden="true">
+            <span class="case-tag tag-a">日化日用</span><span class="case-tag tag-b">美妆护肤</span><span class="case-tag tag-c">家居家装</span><span class="case-tag tag-d">电子周边</span><span class="case-tag tag-e">3C 数码</span><span class="case-tag tag-f">手绘科技</span>
+            <div class="case-count"><strong>800+</strong><small>案例</small></div>
+          </div>
+          <div class="proof-copy"><h3>800+ 项目案例</h3><p>长期服务多行业、多平台的视觉需求，从日常电商内容到品牌营销活动，积累了覆盖不同品类与应用场景的设计经验。</p></div>
+        </article>
+      </div>
+
+      <div class="service-process reveal">
+        <div class="process-copy"><small>ONE-STOP DESIGN SERVICE</small><h3>一站式解决你的设计需求问题</h3><p>承接电商平面相关的各类线上及线下设计需求。服务保质保量、报价清晰透明，并严格按照约定工期完成交付。</p></div>
+        <div class="process-flow" aria-label="设计合作流程">
+          <div class="process-path" aria-hidden="true"></div>
+          <article><b>01</b><h4>交换联系方式</h4><p>添加微信或通过邮箱建立联系</p></article>
+          <article><b>02</b><h4>沟通设计需求</h4><p>确认平台、尺寸、数量、素材与时间</p></article>
+          <article><b>03</b><h4>确认方案与报价</h4><p>明确工作范围、费用、修改次数和排期</p></article>
+          <article><b>04</b><h4>设计制作与反馈</h4><p>按计划完成初稿并根据约定调整</p></article>
+          <article><b>05</b><h4>验收并完成交付</h4><p>确认最终效果并交付完整文件</p></article>
+        </div>
+        <div class="process-actions"><button class="service-button service-button-primary interactive-pill" type="button" id="open-contact-modal" aria-haspopup="dialog">开始沟通需求 <span>↗</span></button><button class="service-button service-button-outline interactive-pill" type="button" id="open-price-list">查看设计服务报价 <span>↗</span></button></div>
+      </div>
+    </section>
+    <div class="contact-modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" aria-hidden="true">
+      <div class="contact-modal-panel">
+        <button class="contact-modal-close" type="button" aria-label="关闭联系方式">×</button>
+        <div class="contact-modal-intro"><small>START A PROJECT</small><h2 id="contact-modal-title">开始沟通需求</h2><p>欢迎联系我沟通项目内容、交付时间和设计需求。</p></div>
+        <div class="contact-modal-list">
+          <a class="contact-method" href="tel:18053832147"><span>手机号</span><strong>18053832147</strong><i>拨打 ↗</i></a>
+          <button class="contact-method contact-copy" type="button" data-copy="lyh-ahuihui"><span>微信号</span><strong>lyh-ahuihui</strong><i>复制</i></button>
+        </div>
+        <p class="contact-copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="price-modal" id="price-modal" role="dialog" aria-modal="true" aria-labelledby="price-modal-title" aria-hidden="true">
+      <div class="price-modal-panel">
+        <button class="price-modal-close" type="button" aria-label="关闭报价单">×</button>
+        <div class="price-modal-head"><small>DESIGN PRICE LIST</small><h2 id="price-modal-title">设计服务参考报价</h2><p>具体价格暂时保留待填写。后续可根据服务类型、数量、页面长度和制作难度逐项完善。</p></div>
+        <div class="price-table">
+          <div class="price-row price-table-head"><span>服务类型</span><span>计价方式</span><span>参考价格</span></div>
+          <div class="price-row"><strong>线下物料设计</strong><span>单张 / 单项</span><b>待填写</b></div>
+          <div class="price-row"><strong>国内电商页面</strong><span>单页 / 按长度</span><b>待填写</b></div>
+          <div class="price-row"><strong>Amazon 主副图</strong><span>单张 / 整套</span><b>待填写</b></div>
+          <div class="price-row"><strong>A+ / 高级 A+</strong><span>按套</span><b>待填写</b></div>
+          <div class="price-row"><strong>独立站页面</strong><span>单页 / 整站</span><b>待填写</b></div>
+          <div class="price-row"><strong>图片修改</strong><span>单张 / 批量</span><b>待填写</b></div>
+        </div>
+        <p class="price-note">最终报价将根据素材完整度、设计数量、制作难度、修改范围及交付时间确定。</p>
+      </div>
+    </div>
+
+    <section class="giant-marquee" aria-hidden="true"><div><span>电商详情页</span><i>·</i><span>Amazon A+</span><i>·</i><span>Banner 设计</span><i>·</i><span>线下物料</span><i>·</i><span>图片精修</span><i>·</i></div></section>
+
+    <section class="journal personal-practice dark-section" id="journal">
+      <header class="practice-head reveal">
+        <p class="kicker">05 / PERSONAL PRACTICE</p>
+        <div class="practice-title-row"><h2>设计之外，<br><em>我也在探索与创作。</em></h2><p>绘画、摄影和视频，是我观察日常、练习构图与记录灵感的方式。这里收录了精选人像摄影作品，也会持续加入新的个人创作。</p></div>
+      </header>
+
+      <nav class="practice-filters reveal" aria-label="个人创作分类筛选">
+        <button class="practice-filter is-active" type="button" data-filter="all" aria-pressed="true">综合 <span>58</span></button>
+        <button class="practice-filter" type="button" data-filter="drawing" aria-pressed="false">绘画 <span>5</span></button>
+        <button class="practice-filter" type="button" data-filter="photo" aria-pressed="false">摄影 <span>51</span></button>
+        <button class="practice-filter" type="button" data-filter="video" aria-pressed="false">视频 <span>2</span></button>
+      </nav>
+
+      <div class="practice-window reveal">
+        <div class="practice-scroll" id="practice-scroll" tabindex="0" aria-label="个人创作瀑布流，向下滚动浏览">
+          <div class="practice-grid" id="practice-grid">
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-10.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-tall" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-11.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-12.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-square" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-13.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-14.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-15.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-tall" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-16.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-17.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-square" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-18.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-19.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-20.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-tall" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-21.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-22.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-23.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-24.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-25.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-tall" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-26.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-27.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-square" type="button" data-category="photo" data-kind="image" data-title="人像写真" data-note="室内与街景人像练习，捕捉不同光线下的情绪。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-28.webp" alt="人像写真摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>人像写真</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-29.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-30.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-tall" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以花园与自然为背景的汉服人像，尝试环境构图与色彩层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-31.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="花墙与人物的横向构图，保留环境层次与留白。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-32.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="街巷环境中的人像记录，突出人物与空间关系。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-33.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="花卉场景中的横向人像，记录丰富色彩与环境氛围。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-34.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="绿植背景下的横向特写，突出发饰与人物神态。" data-orientation="landscape"><span class="practice-art"><img src="assets/practice/photos/photo-35.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="绿叶与人物神态相映的汉服人像。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-36.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="以叶片作前景的汉服人像，记录轻松自然的姿态。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-37.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="花叶之间的侧面特写，呈现妆发与环境细节。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-38.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="蕉叶背景下的汉服人像，保留人物与环境的完整层次。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-39.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="仰望枝叶的侧面姿态，记录动作与光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-40.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="庭院绿植背景下的自然光汉服人像。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-41.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="紫藤花下的汉服人像，呈现人物与花枝的互动。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-42.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="室内空间中的汉服人像，保留环境氛围。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-43.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="花木庭院中的全身汉服人像。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-44.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="茶席空间中的汉服人像与生活场景。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-45.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="户外园景中的坐姿汉服人像。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-46.webp" alt="汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰、庭院空间与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-47.webp" alt="红伞汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统建筑与人物动态。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-48.webp" alt="古建筑前的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰、庭院空间与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-49.webp" alt="红伞侧影汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统建筑与人物神态。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-50.webp" alt="持灯笼的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰与人物细节。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-51.webp" alt="红伞近景汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰、庭院空间与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-52.webp" alt="红伞下的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰、庭院空间与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-53.webp" alt="庭院红伞汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-54.webp" alt="绿荫下的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰与庭院环境。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-55.webp" alt="树林光影中的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统建筑与人物姿态。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-56.webp" alt="手持团扇的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录草地环境与自然光影。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-57.webp" alt="草地光影中的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰与庭院空间。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-58.webp" alt="庭院环境中的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统服饰与自然场景。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-59.webp" alt="花园石景中的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="photo" data-kind="image" data-title="汉服人像" data-note="汉服人像摄影作品，记录传统建筑、庭院与人物。" data-orientation="portrait"><span class="practice-art"><img src="assets/practice/photos/photo-60.webp" alt="园林环境中的汉服人像摄影作品" loading="lazy" decoding="async"></span><span class="practice-tag"><b>▧</b>汉服人像</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="drawing" data-kind="image" data-title="彩铅静物设计" data-note="彩铅绘制的瓶身造型与装饰花卉图案。"><span class="practice-art"><img src="assets/practice/drawings/drawing-01.webp" alt="彩铅花卉瓶身设计手稿" loading="lazy" decoding="async"></span><span class="practice-tag"><b>✎</b>彩铅静物设计</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="drawing" data-kind="image" data-title="玩偶角色设计" data-note="以彩铅完成的可爱玩偶角色造型练习。"><span class="practice-art"><img src="assets/practice/drawings/drawing-02.webp" alt="彩铅玩偶角色设计手稿" loading="lazy" decoding="async"></span><span class="practice-tag"><b>✎</b>玩偶角色设计</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="drawing" data-kind="image" data-title="手提包设计" data-note="以植物图案为灵感的手提包造型与配色练习。"><span class="practice-art"><img src="assets/practice/drawings/drawing-03.webp" alt="彩铅手提包设计手稿" loading="lazy" decoding="async"></span><span class="practice-tag"><b>✎</b>手提包设计</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="drawing" data-kind="image" data-title="人物造型练习" data-note="以彩铅探索人物形态与色彩组合。"><span class="practice-art"><img src="assets/practice/drawings/drawing-04.webp" alt="彩铅人物造型练习手稿" loading="lazy" decoding="async"></span><span class="practice-tag"><b>✎</b>人物造型练习</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="drawing" data-kind="image" data-title="油画风景写生" data-note="旅行中的油画作品记录，呈现海岸与四季风景。"><span class="practice-art"><img src="assets/practice/drawings/drawing-05.webp" alt="多幅油画风景写生作品记录" loading="lazy" decoding="async"></span><span class="practice-tag"><b>✎</b>油画风景写生</span></button>
+            <button class="practice-item practice-portrait" type="button" data-category="video" data-kind="video" data-title="城市漫游" data-note="街道、树影与人群的竖屏影像记录"><span class="practice-art p-art-09"><video src="assets/practice/videos/practice-video-02-web.mp4" poster="assets/practice/videos/practice-video-02-poster.webp" muted playsinline preload="metadata" aria-label="城市漫游视频预览"></video><span class="practice-play">▶</span><small>00:13</small></span><span class="practice-tag"><b>▶</b>城市漫游</span></button>
+            <button class="practice-item practice-landscape" type="button" data-category="video" data-kind="video" data-title="旅途影像" data-note="车窗外的光线、山景与移动瞬间"><span class="practice-art p-art-13"><video src="assets/practice/videos/practice-video-03-web.mp4" poster="assets/practice/videos/practice-video-03-poster.webp" muted playsinline preload="metadata" aria-label="旅途影像视频预览"></video><span class="practice-play">▶</span><small>00:14</small></span><span class="practice-tag"><b>▶</b>旅途影像</span></button>
+          </div>
+        </div>
+        <aside class="practice-scroll-control" aria-label="作品浏览进度">
+          <button class="practice-scroll-step practice-scroll-up" type="button" aria-label="向上翻阅作品">⌃</button>
+          <input id="practice-scrollbar" type="range" min="0" max="1000" value="0" aria-label="拖动浏览个人作品">
+          <button class="practice-scroll-step practice-scroll-down" type="button" aria-label="向下翻阅作品">⌄</button>
+        </aside>
+        <div class="practice-scroll-status"><b id="practice-visible-count">58</b><span>件作品 · 向下浏览</span></div>
+      </div>
+    </section>
+
+    <div class="practice-modal" id="practice-modal" role="dialog" aria-modal="true" aria-labelledby="practice-modal-title" aria-hidden="true">
+      <div class="practice-modal-panel"><button class="practice-modal-close" type="button" aria-label="关闭个人作品预览">×</button><div class="practice-modal-visual"></div><div class="practice-modal-copy"><small>PERSONAL PRACTICE</small><h3 id="practice-modal-title">个人创作</h3><p id="practice-modal-note"></p><button class="practice-video-toggle" type="button">▶ 播放视频</button></div></div>
+    </div>
+
+    <section class="contact contact-cta" id="contact">
+      <div class="contact-orb contact-orb-a"></div><div class="contact-orb contact-orb-b"></div>
+      <div class="contact-cta-copy reveal">
+        <p>Got a project in mind?</p>
+        <h2><em>Let’s talk</em></h2>
+        <a class="contact-start interactive-pill" href="#services"><span>start a project</span><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#top">AHUI®</a><p>跨境电商设计师 · 国内电商设计<br>深圳 · 可远程合作</p><div><a href="#about">个人简介</a><a href="#experience">工作履历</a><a href="#portfolio">作品展示</a><a href="#journal">能力拓展</a><a href="#services">找我合作</a></div><span>© 2026 AHUI PORTFOLIO</span></footer>
+  <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" aria-hidden="true"><div class="project-modal-panel"><button class="project-modal-close" type="button" aria-label="关闭项目详情">×</button><div class="project-modal-visual"></div><div class="project-modal-copy"><small>SELECTED PROJECT</small><h3 id="project-modal-title">跨境电商视觉</h3><p>这里是项目详情占位模块。之后可以加入项目背景、设计思路、视觉成果、过程图片和最终页面展示。</p></div></div></div>
+  <script src="script.js"></script>
+  <script src="social-showcase.js"></script>
+  <script src="service-offer.js"></script>
+  <script src="personal-practice.js"></script>
+  <script src="interactions.js"></script>
+</body>
+</html>
+
+
+
+

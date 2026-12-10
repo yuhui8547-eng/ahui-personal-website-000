@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>作品集查看 — AHUI®</title>
+  <style>
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{display:flex;flex-direction:column;overflow:hidden;background:#11130f;color:#fff;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+    .viewer-bar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;padding:12px max(18px,calc((100vw - 1180px)/2));border-bottom:1px solid rgba(255,255,255,.14);background:#11130f}
+    .back-link{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:10px 17px;color:#fff;text-decoration:none;font-size:12px;transition:.25s}
+    .back-link:hover{background:#fff;color:#11130f}
+    .back-link i{font-style:normal;font-size:18px;line-height:1}
+    .viewer-title{min-width:0;text-align:right}
+    .viewer-title small{display:block;margin-bottom:3px;color:#9ca397;font-size:8px;letter-spacing:.16em}
+    .viewer-title strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:600}
+    .viewer-frame{display:block;width:100%;height:calc(100vh - 72px);border:0;background:#2b2d29}
+    .viewer-error{display:none;margin:auto;padding:30px;text-align:center;line-height:1.8}
+    .viewer-error a{color:#dfff00}
+    @media(max-width:600px){.viewer-bar{min-height:64px;padding:10px 14px}.back-link{padding:9px 13px}.viewer-title small{display:none}.viewer-title strong{max-width:48vw;font-size:12px}.viewer-frame{height:calc(100vh - 64px)}}
+  </style>
+</head>
+<body>
+  <header class="viewer-bar">
+    <a class="back-link" href="index.html#archive-projects"><i>←</i><span>返回作品归档</span></a>
+    <div class="viewer-title"><small>PORTFOLIO ARCHIVE</small><strong id="portfolio-title">作品集查看</strong></div>
+  </header>
+  <iframe class="viewer-frame" id="portfolio-frame" title="完整作品集 PDF"></iframe>
+  <div class="viewer-error" id="viewer-error">未找到该作品集。<br><a href="index.html#archive-projects">返回作品归档</a></div>
+  <script>
+    const portfolios={
+      amazon:{title:'海外电商与家居视觉',file:'assets/portfolio/archive/ahui-amazon-home-portfolio-web.pdf'},
+      '3c':{title:'3C 数码与国内电商',file:'assets/portfolio/archive/ahui-3c-portfolio-web.pdf'}
+    };
+    const selected=portfolios[new URLSearchParams(location.search).get('portfolio')];
+    const frame=document.getElementById('portfolio-frame');
+    if(selected){
+      document.getElementById('portfolio-title').textContent=selected.title;
+      document.title=selected.title+' — AHUI®';
+      frame.src=selected.file+'#view=FitH';
+    }else{
+      frame.style.display='none';
+      document.getElementById('viewer-error').style.display='block';
+    }
+  </script>
+</body>
+</html>

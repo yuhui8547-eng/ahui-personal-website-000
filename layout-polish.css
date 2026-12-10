@@ -1,0 +1,45 @@
+/* Final alignment pass: shared content rails and a consistent section rhythm. */
+:root{--content-rail:1180px;--section-space:120px;--portfolio-step:72px}
+
+@media(min-width:801px){
+  .about-section,.work-section,.capabilities,.journal,.service-offer,footer{
+    padding-left:max(24px,calc((100vw - var(--content-rail))/2));
+    padding-right:max(24px,calc((100vw - var(--content-rail))/2));
+  }
+  .about-section,.work-section,.capabilities,.journal,.service-offer{
+    padding-top:var(--section-space);
+    padding-bottom:var(--section-space);
+  }
+  .portfolio-section{padding-top:96px;padding-bottom:96px}
+  .portfolio-block{padding-top:var(--portfolio-step);padding-bottom:var(--portfolio-step)}
+  .portfolio-block.page-projects{padding-top:24px}
+  .portfolio-block.archive-projects{padding-bottom:24px}
+  footer{padding-top:48px;padding-bottom:48px}
+}
+
+@media(max-width:800px){
+  .about-section,.work-section,.capabilities,.journal,.service-offer{
+    padding-top:84px;
+    padding-bottom:84px;
+  }
+  .portfolio-section{padding:64px 24px}
+  .portfolio-block{padding-top:44px;padding-bottom:44px}
+  .portfolio-block.page-projects{padding-top:20px}
+  .portfolio-block.archive-projects{padding-bottom:20px}
+  .banner-gallery{margin-left:-24px;margin-right:-24px}
+  .social-projects{margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px}
+  .social-stage{margin-left:-24px;margin-right:-24px}
+  footer{padding:48px 24px}
+
+  /* Let the opening portfolio cards read as the main mobile visual. */
+  .hero-showcase{height:clamp(220px,43vw,350px);bottom:42px}
+  .showcase-track{top:14px}
+  .showcase-group{gap:12px;padding-right:12px}
+  .showcase-card{width:min(68vw,600px)}
+
+  /* Give the portrait mobile mockup more of the available showcase width. */
+  .page-player{padding-left:14px;padding-right:14px}
+  .page-player-stage{padding-left:18px;padding-right:18px}
+  .device-gallery{width:min(100%,420px);max-width:none}
+  .device-unit-phone{grid-template-columns:minmax(0,1fr) 13px;gap:6px}
+}
