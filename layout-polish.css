@@ -88,6 +88,11 @@
   .player-arrow:hover{transform:translateY(-2px)}
   .player-prev{left:calc(50% - 48px)}
   .player-next{right:calc(50% - 48px)}
+  .device-unit{grid-template-columns:minmax(0,1fr) 30px;gap:5px}
+  .device-scroll-control{width:30px;min-height:150px;touch-action:none}
+  .device-scrollbar{width:26px;touch-action:none;pointer-events:auto;cursor:ns-resize}
+  .device-scrollbar::-webkit-slider-runnable-track{width:3px}
+  .device-scrollbar::-webkit-slider-thumb{width:15px;height:24px;margin-left:-6px}
 }
 
 /* A restrained entrance and responsive light give the opening more depth. */
@@ -104,3 +109,10 @@
   .showcase-card{transition:filter .35s ease,box-shadow .45s ease}
 }
 @media(max-width:800px){.hero:before{display:none}}
+
+/* Keep the service words in an uninterrupted, seamless marquee. */
+.giant-marquee{overflow:hidden}
+.giant-marquee-track{display:flex;width:max-content;align-items:center;animation:ticker 28s linear infinite;will-change:transform}
+.giant-marquee-group{display:flex;flex:0 0 auto;align-items:center;gap:34px;padding-right:34px;white-space:nowrap}
+@media(max-width:800px){.giant-marquee-group{gap:24px;padding-right:24px}}
+@media(prefers-reduced-motion:reduce){.giant-marquee-track{animation:none}}

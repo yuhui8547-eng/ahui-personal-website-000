@@ -37,35 +37,53 @@
   <main class="pages" id="pages" aria-label="作品集完整页面"></main>
   <div class="viewer-error" id="viewer-error">未找到该作品集。<br><a href="index.html#archive-projects">返回作品归档</a></div>
   <script>
-    const portfolios={
-      amazon:{title:'海外电商与家居视觉',pages:'assets/portfolio/archive/amazon-pages',count:13},
-      '3c':{title:'3C 数码与国内电商',pages:'assets/portfolio/archive/3c-pages',count:12}
-    };
-    const selected=portfolios[new URLSearchParams(location.search).get('portfolio')];
-    if(selected){
-      document.getElementById('portfolio-title').textContent=selected.title+' — AHUI®';
-      document.title=selected.title+' — AHUI®';
-      const pages=document.getElementById('pages');
-      const fragment=document.createDocumentFragment();
-      for(let i=1;i<=selected.count;i++){
-        const figure=document.createElement('figure');
-        figure.className='page';
-        const image=document.createElement('img');
-        image.src=selected.pages+'/page-'+String(i).padStart(2,'0')+'.jpg';
-        image.alt=selected.title+'，第 '+i+' 页';
-        image.loading=i<3?'eager':'lazy';
-        image.decoding='async';
-        if(i===1)image.fetchPriority='high';
-        image.addEventListener('error',()=>{figure.remove();}, {once:true});
-        figure.append(image);
-        fragment.append(figure);
+    (function () {
+      var query = location.search || '';
+      var match = query.match(/[?&]portfolio=(amazon|3c)(?:&|$)/i);
+      var key = match ? match[1].toLowerCase() : '';
+      var portfolios = {
+        amazon: { title: '海外电商与家居视觉', pages: 'assets/portfolio/archive/amazon-pages', count: 13 },
+        '3c': { title: '3C 数码与国内电商', pages: 'assets/portfolio/archive/3c-pages', count: 12 }
+      };
+      var selected = portfolios[key];
+      var pages = document.getElementById('pages');
+      var error = document.getElementById('viewer-error');
+      var title = document.getElementById('portfolio-title');
+
+      if (!selected) {
+        pages.style.display = 'none';
+        error.style.display = 'block';
+        return;
       }
-      pages.append(fragment);
-    }else{
-      document.getElementById('pages').style.display='none';
-      document.getElementById('viewer-error').style.display='block';
-    }
+
+      title.innerHTML = selected.title + ' — AHUI®';
+      document.title = selected.title + ' — AHUI®';
+
+      for (var i = 1; i <= selected.count; i++) {
+        var figure = document.createElement('figure');
+        var image = document.createElement('img');
+        var number = ('0' + i).slice(-2);
+        figure.className = 'page';
+        image.src = selected.pages + '/page-' + number + '.jpg';
+        image.alt = selected.title + '，第 ' + i + ' 页';
+        image.setAttribute('loading', i < 3 ? 'eager' : 'lazy');
+        image.setAttribute('decoding', 'async');
+        image.onerror = function () {
+          this.parentNode.className = 'page page-error';
+          this.alt = '页面图片暂时无法加载，请检查发布包中 assets/portfolio/archive 下的作品图片文件。';
+          this.style.display = 'block';
+          this.style.width = '100%';
+          this.style.height = '72px';
+          this.style.padding = '20px';
+          this.style.background = '#e8e9e1';
+          this.style.color = '#4b5148';
+        };
+        figure.appendChild(image);
+        pages.appendChild(figure);
+      }
+    }());
   </script>
 </body>
 </html>
+
 
