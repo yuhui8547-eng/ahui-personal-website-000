@@ -7,57 +7,44 @@
   <title>作品集查看 — AHUI®</title>
   <style>
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth;background:#f5f6ef}
+    html{background:#f5f6ef;scroll-behavior:smooth}
     body{margin:0;background:#f5f6ef;color:#171917;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
-    .viewer-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px;padding:10px max(18px,calc((100vw - 1180px)/2));border-bottom:1px solid rgba(255,255,255,.14);background:rgba(17,19,15,.97);color:#fff;backdrop-filter:blur(16px)}
-    .viewer-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
-    .back-link,.viewer-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:0 13px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;text-decoration:none;font-size:11px;white-space:nowrap;transition:background .2s,border-color .2s,color .2s}
-    .back-link:hover,.viewer-action:hover{border-color:#dfff00;color:#dfff00}
-    .back-link i{font-style:normal;font-size:18px;line-height:1}
-    .viewer-title{min-width:0;text-align:right}
-    .viewer-title small{display:block;margin-bottom:3px;color:#9ca397;font-size:8px;letter-spacing:.16em}
-    .viewer-title strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:600}
-    .pages{width:min(100%,1060px);margin:0 auto;padding:28px 24px 70px}
-    .page{margin:0 auto 22px;background:#fff;box-shadow:0 8px 32px rgba(22,29,18,.12);line-height:0}
-    .page img{display:block;width:100%;height:auto}
+    .viewer-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:10px max(18px,calc((100vw - 1080px)/2));border-bottom:1px solid rgba(255,255,255,.14);background:rgba(17,19,15,.97);color:#fff}
+    .back-link{display:inline-flex;align-items:center;gap:9px;min-height:40px;padding:0 15px;border:1px solid rgba(255,255,255,.38);border-radius:999px;color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+    .back-link:hover{border-color:#dfff00;color:#dfff00}
+    .back-link i{font-style:normal;font-size:19px;line-height:1}
+    .viewer-title{min-width:0;overflow:hidden;text-align:right;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:600}
+    .pages{width:min(100%,1000px);margin:0 auto;padding:24px 24px 64px}
+    .page{width:100%;margin:0 auto;line-height:0}
+    .page img{display:block;width:100%;height:auto;margin:0 auto;background:#fff;box-shadow:0 6px 24px rgba(22,29,18,.1)}
     .viewer-error{display:none;max-width:620px;margin:12vh auto;padding:24px;text-align:center;line-height:1.8}
     .viewer-error a{color:#477339}
     @media(max-width:600px){
-      .viewer-bar{min-height:58px;padding:7px 9px;gap:7px}
-      .viewer-actions{gap:5px}
-      .back-link,.viewer-action{min-height:34px;padding:0 9px;font-size:10px}
-      .back-link{gap:4px}
-      .back-link i{font-size:15px}
-      .viewer-title{flex:1}
-      .viewer-title small{display:none}
-      .viewer-title strong{font-size:11px}
-      .pages{padding:12px 10px 40px}
-      .page{margin-bottom:12px;box-shadow:0 4px 18px rgba(22,29,18,.12)}
+      .viewer-bar{min-height:56px;padding:7px 12px;gap:10px}
+      .back-link{min-height:36px;padding:0 11px;font-size:12px}
+      .viewer-title{font-size:12px}
+      .pages{padding:12px 10px 36px}
+      .page{margin-bottom:0}
+      .page img{box-shadow:0 3px 14px rgba(22,29,18,.1)}
     }
   </style>
 </head>
 <body>
   <header class="viewer-bar">
-    <div class="viewer-actions">
-      <a class="back-link" href="index.html#archive-projects"><i>←</i><span>返回归档</span></a>
-      <a class="viewer-action" id="open-pdf" href="#" target="_blank" rel="noopener">打开 PDF ↗</a>
-      <a class="viewer-action" id="download-pdf" href="#" download>下载 PDF</a>
-    </div>
-    <div class="viewer-title"><small>PORTFOLIO ARCHIVE</small><strong id="portfolio-title">作品集查看</strong></div>
+    <a class="back-link" href="index.html#archive-projects"><i>←</i><span>返回作品归档</span></a>
+    <div class="viewer-title" id="portfolio-title">作品集查看 — AHUI®</div>
   </header>
-  <main class="pages" id="pages" aria-label="作品集页面"></main>
+  <main class="pages" id="pages" aria-label="作品集完整页面"></main>
   <div class="viewer-error" id="viewer-error">未找到该作品集。<br><a href="index.html#archive-projects">返回作品归档</a></div>
   <script>
     const portfolios={
-      amazon:{title:'海外电商与家居视觉',file:'assets/portfolio/archive/ahui-amazon-home-portfolio-web.pdf',pages:'assets/portfolio/archive/amazon-pages',count:13},
-      '3c':{title:'3C 数码与国内电商',file:'assets/portfolio/archive/ahui-3c-portfolio-web.pdf',pages:'assets/portfolio/archive/3c-pages',count:12}
+      amazon:{title:'海外电商与家居视觉',pages:'assets/portfolio/archive/amazon-pages',count:13},
+      '3c':{title:'3C 数码与国内电商',pages:'assets/portfolio/archive/3c-pages',count:12}
     };
     const selected=portfolios[new URLSearchParams(location.search).get('portfolio')];
     if(selected){
-      document.getElementById('portfolio-title').textContent=selected.title;
+      document.getElementById('portfolio-title').textContent=selected.title+' — AHUI®';
       document.title=selected.title+' — AHUI®';
-      document.getElementById('open-pdf').href=selected.file+'#view=FitH';
-      document.getElementById('download-pdf').href=selected.file;
       const pages=document.getElementById('pages');
       const fragment=document.createDocumentFragment();
       for(let i=1;i<=selected.count;i++){
@@ -66,8 +53,10 @@
         const image=document.createElement('img');
         image.src=selected.pages+'/page-'+String(i).padStart(2,'0')+'.jpg';
         image.alt=selected.title+'，第 '+i+' 页';
-        image.loading=i===1?'eager':'lazy';
+        image.loading=i<3?'eager':'lazy';
+        image.decoding='async';
         if(i===1)image.fetchPriority='high';
+        image.addEventListener('error',()=>{figure.remove();}, {once:true});
         figure.append(image);
         fragment.append(figure);
       }
@@ -79,3 +68,4 @@
   </script>
 </body>
 </html>
+
