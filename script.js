@@ -10,10 +10,21 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
 const glow = document.querySelector('.cursor-glow');
-window.addEventListener('pointermove', (event) => {
-  glow.style.left = `${event.clientX}px`;
-  glow.style.top = `${event.clientY}px`;
-});
+const hero = document.querySelector('.hero');
+const reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (glow && window.matchMedia('(pointer:fine)').matches) {
+  window.addEventListener('pointermove', (event) => {
+    glow.style.left = `${event.clientX}px`;
+    glow.style.top = `${event.clientY}px`;
+    if (hero && !reduceMotionQuery.matches) {
+      const bounds = hero.getBoundingClientRect();
+      const x = Math.min(100, Math.max(0, ((event.clientX - bounds.left) / bounds.width) * 100));
+      const y = Math.min(100, Math.max(0, ((event.clientY - bounds.top) / bounds.height) * 100));
+      hero.style.setProperty('--hero-glow-x', `${x}%`);
+      hero.style.setProperty('--hero-glow-y', `${y}%`);
+    }
+  }, { passive: true });
+}
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener('click', (event) => {
