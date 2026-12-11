@@ -9,21 +9,24 @@
     html,body{height:100%;margin:0}
     body{display:flex;flex-direction:column;overflow:hidden;background:#11130f;color:#fff;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
     .viewer-bar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px;padding:12px max(18px,calc((100vw - 1180px)/2));border-bottom:1px solid rgba(255,255,255,.14);background:#11130f}
+    .viewer-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
     .back-link{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:10px 17px;color:#fff;text-decoration:none;font-size:12px;transition:.25s}
     .back-link:hover{background:#fff;color:#11130f}
     .back-link i{font-style:normal;font-size:18px;line-height:1}
+    .viewer-action{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 13px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#dce1d8;text-decoration:none;font-size:11px;white-space:nowrap;transition:.25s}
+    .viewer-action:hover{border-color:#dfff00;color:#dfff00}
     .viewer-title{min-width:0;text-align:right}
     .viewer-title small{display:block;margin-bottom:3px;color:#9ca397;font-size:8px;letter-spacing:.16em}
     .viewer-title strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:600}
-    .viewer-frame{display:block;width:100%;height:calc(100vh - 72px);border:0;background:#2b2d29}
+    .viewer-frame{display:block;width:100%;height:calc(100vh - 72px);height:calc(100dvh - 72px);border:0;background:#2b2d29}
     .viewer-error{display:none;margin:auto;padding:30px;text-align:center;line-height:1.8}
     .viewer-error a{color:#dfff00}
-    @media(max-width:600px){.viewer-bar{min-height:64px;padding:10px 14px}.back-link{padding:9px 13px}.viewer-title small{display:none}.viewer-title strong{max-width:48vw;font-size:12px}.viewer-frame{height:calc(100vh - 64px)}}
+    @media(max-width:600px){.viewer-bar{min-height:64px;padding:8px 10px;gap:8px}.viewer-actions{gap:5px}.back-link{gap:5px;padding:8px 10px;font-size:10px}.viewer-action{min-height:34px;padding:0 9px;font-size:10px}.viewer-title{flex:1}.viewer-title small{display:none}.viewer-title strong{max-width:100%;font-size:11px}.viewer-frame{height:calc(100vh - 64px);height:calc(100dvh - 64px);-webkit-overflow-scrolling:touch}}
   </style>
 </head>
 <body>
   <header class="viewer-bar">
-    <a class="back-link" href="index.html#archive-projects"><i>←</i><span>返回作品归档</span></a>
+    <div class="viewer-actions"><a class="back-link" href="index.html#archive-projects"><i>←</i><span>返回归档</span></a><a class="viewer-action" id="open-pdf" href="#" target="_blank" rel="noopener">新窗口打开 ↗</a><a class="viewer-action" id="download-pdf" href="#" download>下载 PDF</a></div>
     <div class="viewer-title"><small>PORTFOLIO ARCHIVE</small><strong id="portfolio-title">作品集查看</strong></div>
   </header>
   <iframe class="viewer-frame" id="portfolio-frame" title="完整作品集 PDF"></iframe>
@@ -38,7 +41,9 @@
     if(selected){
       document.getElementById('portfolio-title').textContent=selected.title;
       document.title=selected.title+' — AHUI®';
-      frame.src=selected.file+'#view=FitH';
+      document.getElementById('open-pdf').href=selected.file+'#view=FitH';
+      document.getElementById('download-pdf').href=selected.file;
+      frame.src=selected.file+'#view=FitH&toolbar=1';
     }else{
       frame.style.display='none';
       document.getElementById('viewer-error').style.display='block';

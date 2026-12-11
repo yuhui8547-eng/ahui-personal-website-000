@@ -42,4 +42,19 @@
   .page-player-stage{padding-left:18px;padding-right:18px}
   .device-gallery{width:min(100%,420px);max-width:none}
   .device-unit-phone{grid-template-columns:minmax(0,1fr) 13px;gap:6px}
+
+  /* Replace the overlapping linear aurora bands with one diffuse glow on
+     narrow screens; mobile GPU blur can otherwise show visible color patches. */
+  .hero{isolation:isolate;background:radial-gradient(ellipse 110% 42% at 50% 45%,rgba(148,190,0,.25),transparent 72%),#050605}
+  .hero:after{z-index:0;background:radial-gradient(ellipse 120% 70% at 50% 48%,transparent 18%,rgba(0,0,0,.42) 100%)}
+  .aurora{display:none}
+
+  /* Make the opening artwork the dominant mobile element and keep the full
+     card visible rather than letting the track clip its lower edge. */
+  .hero{min-height:calc(860px + min(46vw,210px));padding-bottom:calc(180px + min(34vw,145px))}
+  .hero-showcase{height:clamp(300px,78vw,390px);bottom:44px;overflow:hidden}
+  .showcase-track{top:20px}
+  .showcase-group{gap:14px;padding-right:14px}
+  .showcase-card{width:min(82vw,520px);aspect-ratio:16/10;border-radius:13px}
+  .showcase-hint{bottom:9px;font-size:8px}
 }
