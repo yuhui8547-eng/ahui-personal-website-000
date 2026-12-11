@@ -63,22 +63,31 @@
    of the first screen for the portfolio carousel. */
 @media(max-width:800px){
   .hero{
-    display:flex;
-    align-items:flex-start;
-    justify-content:center;
-    min-height:max(680px,100svh);
-    padding:calc(92px + env(safe-area-inset-top,0px)) 18px 0;
+    display:block;
+    min-height:0;
+    padding:calc(94px + env(safe-area-inset-top,0px)) 18px 0;
   }
-  .hero-copy{width:100%;max-width:620px;margin:clamp(16px,3.5svh,34px) auto 0}
-  .hero h1{margin:18px 0; font-size:clamp(42px,11vw,58px);letter-spacing:-2.5px}
-  .hero h1 em{font-size:.5em;line-height:1.1;letter-spacing:-1px;margin-top:8px}
-  .hero-intro{max-width:560px;margin:0 auto 18px;font-size:15px;line-height:1.55}
+  .hero-copy{width:100%;max-width:620px;margin:0 auto}
+  .hero .eyebrow{font-size:10px;letter-spacing:1px}
+  .hero h1{margin:16px 0;font-size:clamp(39px,10.5vw,56px);letter-spacing:-2.5px}
+  .hero h1 em{font-size:.48em;line-height:1.08;letter-spacing:-1px;margin-top:7px}
+  .hero-intro{max-width:560px;margin:0 auto 16px;font-size:14px;line-height:1.5}
   .hero-actions{flex-direction:row;gap:20px}
   .hero-actions .pill{padding:12px 18px;font-size:12px}
   .hero-actions .text-link{font-size:12px}
-  .hero-showcase{height:clamp(210px,34svh,290px);bottom:12px}
-  .showcase-track{top:8px}
-  .showcase-card{width:min(82vw,520px)}
+  .hero-meta{display:none}
+  .hero-showcase{position:relative;left:auto;right:auto;bottom:auto;width:calc(100% + 36px);height:clamp(188px,55vw,245px);margin:24px -18px 0;overflow:hidden}
+  .showcase-track{top:0}
+  .showcase-group{gap:12px;padding-right:12px}
+  .showcase-card{width:min(78vw,420px);aspect-ratio:16/10}
+  .showcase-hint{bottom:2px}
+
+  /* Keep navigation controls below the mobile mockup instead of on top of it. */
+  .page-player-stage{padding-bottom:66px}
+  .player-arrow{top:auto;bottom:8px;width:40px;height:38px;font-size:27px;transform:none}
+  .player-arrow:hover{transform:translateY(-2px)}
+  .player-prev{left:calc(50% - 48px)}
+  .player-next{right:calc(50% - 48px)}
 }
 
 /* A restrained entrance and responsive light give the opening more depth. */
